@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Matematica Mega Completă 🌈🧮</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #f0fff0, #fffaf0);
+      color: #222;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff6b6b, #f9ca24, #1dd1a1);
+      color: white;
+      padding: 30px 0;
+      font-size: 36px;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      animation: rainbow 8s linear infinite;
+      background-size: 600% 100%;
+    }
+
+    @keyframes rainbow {
+      0% {background-position:0% 0%;}
+      50% {background-position:100% 0%;}
+      100% {background-position:0% 0%;}
+    }
+
+    h2 {
+      margin-top: 50px;
+      font-size: 28px;
+      color: #555;
+    }
+
+    .section {
+      max-width: 850px;
+      margin: 20px auto;
+      padding: 15px;
+      font-size: 18px;
+      line-height: 1.8;
+      text-align: left;
+    }
+
+    .shapes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin: 30px 0;
+    }
+
+    .shape {
+      width: 120px;
+      height: 120px;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      color: white;
+      font-weight: 700;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .shape:hover { transform: scale(1.1) rotate(5deg); }
+
+    .circle {background: #ff4757; border-radius: 50%;}
+    .triangle {background: #1e90ff; clip-path: polygon(50% 0%, 0% 100%, 100% 100%);}
+    .square {background: #2ed573;}
+    .hexagon {background: #ffa502; clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);}
+    .pentagon {background: #ff6348; clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);}
+    .octagon {background: #9b59b6; clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);}
+
+    .quiz, .exercise {
+      background-color: #ffeaa7;
+      padding: 20px;
+      border-radius: 15px;
+      margin: 30px auto;
+      max-width: 750px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    button {
+      background: linear-gradient(45deg, #ff7f50, #f9ca24);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 10px 5px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    button:hover { transform: scale(1.1); }
+
+    footer {
+      margin-top: 60px;
+      padding: 15px;
+      background: linear-gradient(90deg, #ff6b6b, #f9ca24, #1dd1a1);
+      color: white;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    ul { margin-left: 20px; }
+  </style>
+</head>
+<body>
+
+<header>🧮 Matematica Mega Completă – Exerciții și Quiz 🌈</header>
+
+<div class="section">
+  <strong>Introducere:</strong> Matematica este știința numerelor, formelor și logicii.  
+  Ea ne ajută să înțelegem lumea, să rezolvăm probleme și să dezvoltăm gândirea critică.  
+  Această pagină include explicații, exerciții și quiz-uri interactive. 🎨🧠
+</div>
+
+<h2>1️⃣ Numere și Operații</h2>
+<div class="section">
+  - Numere naturale, întregi, raționale și iraționale.<br>
+  - Operații: adunare, scădere, înmulțire și împărțire.<br>
+  - <strong>Exerciții:</strong><br>
+  1) 48 + 37 = ? <br>
+  2) 125 - 68 = ? <br>
+  3) 14 × 6 = ? <br>
+  4) 144 ÷ 12 = ?  
+</div>
+
+<h2>2️⃣ Fracții și Zecimale</h2>
+<div class="section">
+  - Fracțiile arată o parte din întreg (ex: 1/2, 3/4).<br>
+  - Zecimalele pot fi finite sau infinite periodice.<br>
+  - Radicalii (√) sunt folosiți pentru a calcula lungimi exacte.<br>
+  <strong>Exerciții:</strong><br>
+  1) Simplifică 8/12 <br>
+  2) Transformă 0.666... în fracție <br>
+  3) √81 = ?  
+</div>
+
+<h2>3️⃣ Geometrie și Forme</h2>
+<div class="shapes">
+  <div class="shape circle" onclick="alert('Cerc: toate punctele de pe margine sunt la aceeași distanță de centru!')">Cerc 🔵</div>
+  <div class="shape triangle" onclick="alert('Triunghi: 3 laturi și 3 unghiuri!')">Triunghi 🔺</div>
+  <div class="shape square" onclick="alert('Pătrat: 4 laturi și unghiuri egale!')">Pătrat ⬛</div>
+  <div class="shape hexagon" onclick="alert('Hexagon: 6 laturi egale!')">Hexagon ⬡</div>
+  <div class="shape pentagon" onclick="alert('Pentagon: 5 laturi egale!')">Pentagon ⬟</div>
+  <div class="shape octagon" onclick="alert('Octagon: 8 laturi egale!')">Octagon ⬢</div>
+</div>
+<div class="section">
+  <strong>Exercițiu:</strong> Desenează un triunghi dreptunghic cu laturile 3 și 4. Care este ipotenuza?  
+</div>
+
+<h2>4️⃣ Probleme Aplicate</h2>
+<div class="exercise">
+  1) Ai 30 de bomboane și vrei să le împarți între 5 copii. Câte primește fiecare? 🍬<br>
+  2) Pătrat cu latura 6 cm: calculează aria și perimetrul. 📐<br>
+  3) Radical: √121 = ? 🔢<br>
+  4) Transformă 0.(3) în fracție. <br>
+  5) Într-un autobuz sunt 40 de oameni. Dacă 15 coboară, câți rămân? 🚌
+</div>
+
+<h2>5️⃣ Quiz Interactiv</h2>
+<div class="quiz">
+  <p>🧮 Cât face 12 × 8 ?</p>
+  <button onclick="checkAnswer(1)">90</button>
+  <button onclick="checkAnswer(2)">96</button>
+  <button onclick="checkAnswer(3)">104</button>
+  <p id="result"></p>
+
+  <p>🧠 Care este radicalul pătrat al lui 64?</p>
+  <button onclick="checkAnswer2(1)">6</button>
+  <button onclick="checkAnswer2(2)">7</button>
+  <button onclick="checkAnswer2(3)">8</button>
+  <p id="result2"></p>
+
+  <p>📏 Ce formă are 6 laturi egale?</p>
+  <button onclick="checkAnswer3(1)">Pătrat</button>
+  <button onclick="checkAnswer3(2)">Hexagon</button>
+  <button onclick="checkAnswer3(3)">Pentagon</button>
+  <p id="result3"></p>
+
+  <p>➕ 1/2 + 3/4 = ?</p>
+  <button onclick="checkAnswer4(1)">1 1/4</button>
+  <button onclick="checkAnswer4(2)">5/6</button>
+  <button onclick="checkAnswer4(3)">7/8</button>
+  <p id="result4"></p>
+</div>
+
+<script>
+  function checkAnswer(option) {
+    let result = document.getElementById("result");
+    if(option === 2){ result.innerHTML = "✅ Corect! 12 × 8 = 96"; result.style.color="green"; }
+    else{ result.innerHTML="❌ Mai încearcă!"; result.style.color="red"; }
+  }
+  function checkAnswer2(option) {
+    let result2 = document.getElementById("result2");
+    if(option === 3){ result2.innerHTML="✅ Corect! √64 = 8"; result2.style.color="green"; }
+    else{ result2.innerHTML="❌ Mai încearcă!"; result2.style.color="red"; }
+  }
+  function checkAnswer3(option) {
+    let result3 = document.getElementById("result3");
+    if(option === 2){ result3.innerHTML="✅ Corect! Hexagon are 6 laturi."; result3.style.color="green"; }
+    else{ result3.innerHTML="❌ Mai încearcă!"; result3.style.color="red"; }
+  }
+  function checkAnswer4(option) {
+    let result4 = document.getElementById("result4");
+    if(option === 1){ result4.innerHTML="✅ Corect! 1/2 + 3/4 = 1 1/4"; result4.style.color="green"; }
+    else{ result4.innerHTML="❌ Mai încearcă!"; result4.style.color="red"; }
+  }
+</script>
+
+<footer>
+  Creat cu drag 💖 de <strong>Anonim</strong>
+</footer>
+
+</body>
+</html>
